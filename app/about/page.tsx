@@ -259,17 +259,17 @@ const AboutPage: React.FC = () => {
                 <span className={`px-4 py-2 rounded-full text-sm font-medium ${
                   darkMode ? 'bg-gray-800 text-white' : 'bg-gray-100 text-gray-700'
                 }`}>
-                  🎯 Student-Led
+                  Student-Led
                 </span>
                 <span className={`px-4 py-2 rounded-full text-sm font-medium ${
                   darkMode ? 'bg-gray-800 text-white' : 'bg-gray-100 text-gray-700'
                 }`}>
-                  💡 Creative Freedom
+                  Creative Freedom
                 </span>
                 <span className={`px-4 py-2 rounded-full text-sm font-medium ${
                   darkMode ? 'bg-gray-800 text-white' : 'bg-gray-100 text-gray-700'
                 }`}>
-                  🌱 Growth Focused
+                 Growth Focused
                 </span>
               </div>
             </motion.div>
