@@ -17,7 +17,7 @@ const fallbackArticles = [
     category: "Puisi",
     category_name: "Puisi",
     readTime: "3 min read",
-    date: "Jan 15, 2024",
+    date: "Jan 16, 2024",
     likes: 167,
     like_count: 167,
     comments: 31,
